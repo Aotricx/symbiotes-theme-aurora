@@ -2,7 +2,7 @@
   "format": "symbiotes-plugin-mirror@1",
   "id": "symbiotes.theme-aurora",
   "version": "0.1.0",
-  "digest": "5cc14d02ab4d06d18b280ec7a70288e0ce8009491a2eab2a364c02d4aaf2a56b",
+  "digest": "c3ad5d8071c8773a9743823d0334c1f6ca98cd8a4ee018566b81e650d138138c",
   "source": {
     "repository": "Aotricx/Symbiotes",
     "path": "plugins/symbiotes.theme-aurora",

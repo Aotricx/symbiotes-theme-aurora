@@ -9,7 +9,7 @@ Aurora theme: northern lights, with its own assistant jar
 | Plugin id | `symbiotes.theme-aurora` |
 | Version | 0.1.0 |
 | Category | Appearance |
-| Marketplace | `https://symbiotes.dev/plugins/symbiotes.theme-aurora` |
+| Marketplace | [Official listing](https://symbiotes.dev/plugins/symbiotes.theme-aurora) |
 | Runs in | UI |
 | Provides | none |
 | Requires | none |
