@@ -1,0 +1,17 @@
+{
+  "name": "@symbiotes/ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The Symbiotes UI library: components, tokens, themes, motion and overlays. Zero third-party dependencies; React is a peer.",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-dom": "*"
+  }
+}

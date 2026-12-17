@@ -1,0 +1,12 @@
+{
+  "id": "symbiotes.theme-aurora",
+  "version": "0.1.0",
+  "hostApi": "^1.0.0",
+  "description": "Aurora theme: northern lights, with its own assistant jar",
+  "ui": {
+    "entry": "src/index.tsx"
+  },
+  "distribution": {
+    "repository": "Aotricx/Symbiotes"
+  }
+}
