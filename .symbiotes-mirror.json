@@ -2,17 +2,17 @@
   "format": "symbiotes-plugin-mirror@1",
   "id": "symbiotes.theme-aurora",
   "version": "0.1.0",
-  "digest": "8fe1636a9483b37fd0f7b6d22d64ebf9131bece175e9bc759d1ba6547c9cd2fb",
+  "digest": "5cc14d02ab4d06d18b280ec7a70288e0ce8009491a2eab2a364c02d4aaf2a56b",
   "source": {
     "repository": "Aotricx/Symbiotes",
     "path": "plugins/symbiotes.theme-aurora",
-    "commit": "9db8fb1f51c923cbb4bea2827a997e0c51d3da6d",
-    "release": "0.2.316"
+    "commit": "7392641350c2e9354846bd27376f9293f5fef2f3",
+    "release": "0.2.317"
   },
   "bundle": {
     "name": "symbiotes.theme-aurora-0.1.0.symbiotes-plugin",
     "sha256": "e9ac35be5d8118b5d59bcbea741b1ec2f381b08313e1f9bd3e2b663cd2a6d9cc",
-    "url": "https://github.com/Aotricx/Symbiotes/releases/download/0.2.316/symbiotes.theme-aurora-0.1.0.symbiotes-plugin"
+    "url": "https://github.com/Aotricx/symbiotes-theme-aurora/releases/download/v0.1.0/symbiotes.theme-aurora-0.1.0.symbiotes-plugin"
   },
   "listing": {
     "listed": true,

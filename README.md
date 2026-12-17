@@ -2,23 +2,23 @@
 
 Aurora theme: northern lights, with its own assistant jar
 
-> **Generated mirror.** This repository is generated from [Aotricx/Symbiotes](https://github.com/Aotricx/Symbiotes) (`plugins/symbiotes.theme-aurora`) at commit [`9db8fb1f51c9`](https://github.com/Aotricx/Symbiotes/tree/9db8fb1f51c923cbb4bea2827a997e0c51d3da6d/plugins/symbiotes.theme-aurora). It is rewritten at each release of the plugin; changes are made in the main repository, and pull requests here are not merged.
+> **Generated mirror.** This repository is generated from Aotricx/Symbiotes (`plugins/symbiotes.theme-aurora`) at commit `7392641350c2`. Changes are made in the main repository and mirrored here at each plugin release.
 
 | | |
 |---|---|
 | Plugin id | `symbiotes.theme-aurora` |
 | Version | 0.1.0 |
 | Category | Appearance |
-| Marketplace | Official listing: [symbiotes.dev/plugins](https://symbiotes.dev/plugins/Aotricx/symbiotes-theme-aurora) |
+| Marketplace | `https://symbiotes.dev/plugins/symbiotes.theme-aurora` |
 | Runs in | UI |
 | Provides | none |
 | Requires | none |
 | Optional | none |
-| Source release | [0.2.316](https://github.com/Aotricx/Symbiotes/releases/tag/0.2.316) |
+| Source release | 0.2.317 |
 
 ## Install
 
-Symbiotes installs and updates official plugins from its own release feed. Open **Plugins** in Symbiotes and choose **Install**, or, from a checkout of the main repository, run `node scripts/install-published-plugin.mjs symbiotes.theme-aurora`. An installed copy updates itself from that feed.
+Open **Plugins** in Symbiotes and choose **Install**. Symbiotes installs and updates official plugins from its own release feed.
 
 The release `v0.1.0` of this repository carries the same bundle, `symbiotes.theme-aurora-0.1.0.symbiotes-plugin` (SHA-256 `e9ac35be5d8118b5d59bcbea741b1ec2f381b08313e1f9bd3e2b663cd2a6d9cc`), for reference. It is not an update channel.
 
@@ -35,3 +35,5 @@ The release bundle is self-contained and is what Symbiotes runs. To build from s
 ## License
 
 Business Source License 1.1, see [LICENSE](LICENSE). Files under other licenses keep the notices next to them and in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Paths such as `vendor/` and `docs/` in the license and notices refer to the main repository.
